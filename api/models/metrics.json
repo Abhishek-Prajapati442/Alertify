@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "trained_at": "2026-11-30T17:22:17.335442+00:00",
+  "trained_on": "Real historical open datasets (USGS, NOAA IBTrACS, NASA COOLR, Open-Meteo/GloFAS)",
+  "demo_mode": false,
+  "sample_mode": true,
+  "split_strategy": "Strict chronological time-based split (65% train / 15% calibration / 20% test)",
+  "hazards": {
+    "earthquake": {
+      "roc_auc": 0.7745,
+      "pr_auc": 0.3252,
+      "precision": 0.2833,
+      "recall": 0.5965,
+      "precision_at_0_25": 0.2634,
+      "recall_at_0_25": 0.8363,
+      "brier_score": 0.163,
+      "calibration": "platt",
+      "scale_pos_weight": 9.32,
+      "split_counts": {
+        "train": 3889,
+        "val": 898,
+        "test": 1197
+      },
+      "test_positive_rate": 0.1429,
+      "test_window": {
+        "start": "2025-03-21",
+        "end": "2025-09-17"
+      },
+      "is_demo_model": false,
+      "data_source": "real_usgs"
+    },
+    "flood": {
+      "roc_auc": 0.898,
+      "pr_auc": 0.8583,
+      "precision": 0.6789,
+      "recall": 0.8865,
+      "precision_at_0_25": 0.6033,
+      "recall_at_0_25": 0.9694,
+      "brier_score": 0.1441,
+      "calibration": "platt",
+      "scale_pos_weight": 1.99,
+      "split_counts": {
+        "train": 1826,
+        "val": 422,
+        "test": 562
+      },
+      "test_positive_rate": 0.4075,
+      "test_window": {
+        "start": "2025-03-11",
+        "end": "2025-10-23"
+      },
+      "is_demo_model": false,
+      "data_source": "real_open_meteo_glofas_proxy"
+    },
+    "cyclone": {
+      "roc_auc": 0.9893,
+      "pr_auc": 0.8771,
+      "precision": 0.9048,
+      "recall": 0.7379,
+      "precision_at_0_25": 0.6209,
+      "recall_at_0_25": 0.9223,
+      "brier_score": 0.0207,
+      "calibration": "isotonic",
+      "scale_pos_weight": 9.02,
+      "split_counts": {
+        "train": 4550,
+        "val": 1050,
+        "test": 1400
+      },
+      "test_positive_rate": 0.0736,
+      "test_window": {
+        "start": "2026-02-20",
+        "end": "2026-11-22"
+      },
+      "is_demo_model": false,
+      "data_source": "cached_real"
+    },
+    "landslide": {
+      "roc_auc": 0.9984,
+      "pr_auc": 0.9973,
+      "precision": 0.8828,
+      "recall": 0.9912,
+      "precision_at_0_25": 0.7651,
+      "recall_at_0_25": 1.0,
+      "brier_score": 0.0352,
+      "calibration": "platt",
+      "scale_pos_weight": 2.04,
+      "split_counts": {
+        "train": 1092,
+        "val": 252,
+        "test": 336
+      },
+      "test_positive_rate": 0.3393,
+      "test_window": {
+        "start": "2017-07-03",
+        "end": "2017-10-24"
+      },
+      "is_demo_model": false,
+      "data_source": "real_nasa_coolr"
+    }
+  }
+}
